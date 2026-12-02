@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## Removed
+
+- Remove the unused `semver` dependency. Its `<3.0.0` cap kept installs on semver 2.13.0 (CVE-2026-140095).
+
 ## [1.1.39] - 2025-11-21
 
 ## Added
